@@ -1,2 +1,2 @@
 # kahuut
-An implementation of Kahoot which we have named Kahuut.
+A browser-based quiz game named Kahuut, **strongly** drawing inspiration from Kahoot.
