@@ -1,5 +1,7 @@
 #!/bin/bash
 
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+
 # Navigate to the server directory and run the setup script
 cd server || exit
 echo "Setting up the server..."
@@ -16,7 +18,7 @@ elif command -v mate-terminal &> /dev/null; then
 elif command -v xfce4-terminal &> /dev/null; then
     xfce4-terminal -- bash -c 'cd client && npm run dev; exec bash'
 elif [[ "$OSTYPE" == "darwin"* ]]; then
-    osascript -e 'tell application "Terminal" to do script "cd ~/kahuut/client && npm run dev"'
+    osascript -e "tell application \"Terminal\" to do script \"cd $ROOT/client && npm run dev\""
 elif command -v start &> /dev/null; then
     start cmd /k "cd client && npm run dev"
 else

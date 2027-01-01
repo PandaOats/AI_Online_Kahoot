@@ -26,3 +26,7 @@ subprocesses/
 *.sln
 *.sw?
 .env
+
+# Local data
+server/uploads/
+*.rdb
